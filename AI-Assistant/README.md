@@ -1,6 +1,3 @@
-# Build Fellowship: AI-Powered Data Analytics Assistant
-
-Welcome to the Build Fellowship project! Over the next 8 weeks, we'll together build an AI agent that can interact with a dataset of your choice and perform data analysis tasks.
 
 ## What We'll Be Building
 
